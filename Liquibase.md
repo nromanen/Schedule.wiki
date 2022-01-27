@@ -1,4 +1,4 @@
-# * TO CREATE DATABASE STRUCRURE WITHOUT DATA:
+# * TO CREATE DATABASE STRUCTURE WITHOUT DATA:
 
 1. Create new database
 2. Uncomment lines:
@@ -24,11 +24,8 @@ in resources/db/changelog/db.changelog-master.yaml
 6. After all don't forget to change back hibernate.hbm2ddl.auto=validate
 
 # * RULES
-***
 - One change per one ChangeSet
-***
 - Provide Rollbacks for all changes
-***
 - Don't commit generated changeLog files. Use them as base for manually created changeLog
 
 
