@@ -5,14 +5,14 @@
   "- include:
      file: db/changelog/start_database_structure_changelog.yaml"
 in resources/db/changelog/db.changelog-master.yaml
-3. Run "gradle update" or run Tomcat (Liquibase will create database automatically)
+3. Run "gradle update" in terminal or run Tomcat (Liquibase will create database automatically)
 
 # * TO RESTORE FROM SQL FILE:
 
 1. Create new database;
 2. Configure scripts/pgsql_restore.sh
 3. Run "pgsql_restore.sh file.dump" from scripts folder
-4. Run "gradle update" or run Tomcat (Liquibase will update database automatically)
+4. Run "gradle update" in terminal or run Tomcat (Liquibase will update database automatically)
 
 # * TO CREATE CHANGELOG WITH ENTITY CHANGES:
 
